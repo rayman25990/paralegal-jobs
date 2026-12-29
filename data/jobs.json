@@ -1,6 +1,158 @@
 {
  "jobs": [
   {
+   "category": "Trade & Construction Jobs",
+   "company": "EJ Legal",
+   "contract_raw": "permanent",
+   "contract_type": "Permanent",
+   "description": "Construction Paralegal An excellent opportunity has arisen for a Paralegal to join the construction team of a leading city firm. Based in Central London, the Construction Paralegal will be offered a full-time, permanent role. The firm has a large presence in London and works on several high-profile construction matters, such as a prominent football stadium build in London. Your New Role The Construction Paralegal role is varied, with the partners expecting the successful applicant to hold simil…",
+   "experience_evidence": "",
+   "experience_level": "Not stated",
+   "expires": null,
+   "fingerprint": "construction paralegal|ej",
+   "first_seen": "2026-12-29T07:22:11Z",
+   "hours": "Full-time",
+   "hours_raw": "Full-time",
+   "id": "adzuna:6024102240",
+   "ids": [
+    "adzuna:6024102240"
+   ],
+   "last_seen": "2026-12-29T07:22:11Z",
+   "links": {
+    "Adzuna": "https://www.adzuna.co.uk/jobs/details/6024102240?utm_medium=api&utm_source=09275c04"
+   },
+   "location": "London, UK",
+   "policy_focus": false,
+   "posted": "2026-12-29",
+   "practice_area": "Construction",
+   "salary": "£30,000 – £32,250",
+   "salary_estimated": false,
+   "salary_max": 32250.0,
+   "salary_min": 30000.0,
+   "score": 3,
+   "score_reason": "Base 3; no strong signals either way",
+   "source": "Adzuna",
+   "sources": [
+    "Adzuna"
+   ],
+   "title": "Construction Paralegal",
+   "url": "https://www.adzuna.co.uk/jobs/details/6024102240?utm_medium=api&utm_source=09275c04"
+  },
+  {
+   "category": "Legal Jobs",
+   "company": "EJ Legal",
+   "contract_raw": "permanent",
+   "contract_type": "Permanent",
+   "description": "Private Client Paralegal An international law firm is seeking a Paralegal with Private Client experience to play a crucial role and provide support to the rest of the Private Client team. Based in the firm’s London office, the Paralegal will be offered a full-time, permanent position and the first ever paralegal role within this team. Your New Role Key duties of the team’s new Paralegal will include: Handling work in areas such as wills, probates and property Working directly with Partners in t…",
+   "experience_evidence": "",
+   "experience_level": "Not stated",
+   "expires": null,
+   "fingerprint": "private client paralegal|ej",
+   "first_seen": "2026-12-29T07:22:11Z",
+   "hours": "Full-time",
+   "hours_raw": "Full-time",
+   "id": "adzuna:6024102242",
+   "ids": [
+    "adzuna:6024102242"
+   ],
+   "last_seen": "2026-12-29T07:22:11Z",
+   "links": {
+    "Adzuna": "https://www.adzuna.co.uk/jobs/details/6024102242?utm_medium=api&utm_source=09275c04"
+   },
+   "location": "London, UK",
+   "policy_focus": false,
+   "posted": "2026-12-29",
+   "practice_area": "Private Client / Probate",
+   "salary": "£30,000 – £32,000",
+   "salary_estimated": false,
+   "salary_max": 32000.0,
+   "salary_min": 30000.0,
+   "score": 3,
+   "score_reason": "Base 3; no strong signals either way",
+   "source": "Adzuna",
+   "sources": [
+    "Adzuna"
+   ],
+   "title": "Private Client Paralegal",
+   "url": "https://www.adzuna.co.uk/jobs/details/6024102242?utm_medium=api&utm_source=09275c04"
+  },
+  {
+   "category": "Legal Jobs",
+   "company": "EJ Legal",
+   "contract_raw": "permanent",
+   "contract_type": "Permanent",
+   "description": "Property Paralegal A top law firm is looking for a Paralegal to join and assist with various commercial property transactions. Based in the firm’s London office, the Paralegal will be offered a full-time, permanent position that pays up to £35,000 per year. Your New Role This is a fantastic Property Paralegal opportunity that will involve duties such as: Supervising the team’s paralegal Drafting, negotiating and completing short term and contracted out leases as well as longer more standardized…",
+   "experience_evidence": "",
+   "experience_level": "Not stated",
+   "expires": null,
+   "fingerprint": "commercial property paralegal|ej",
+   "first_seen": "2026-12-29T07:22:11Z",
+   "hours": "Full-time",
+   "hours_raw": "Full-time",
+   "id": "adzuna:6024102241",
+   "ids": [
+    "adzuna:6024102241"
+   ],
+   "last_seen": "2026-12-29T07:22:11Z",
+   "links": {
+    "Adzuna": "https://www.adzuna.co.uk/jobs/details/6024102241?utm_medium=api&utm_source=09275c04"
+   },
+   "location": "London, UK",
+   "policy_focus": false,
+   "posted": "2026-12-29",
+   "practice_area": "Property / Real Estate",
+   "salary": "£30,000 – £35,000",
+   "salary_estimated": false,
+   "salary_max": 35000.0,
+   "salary_min": 30000.0,
+   "score": 3,
+   "score_reason": "Base 3; no strong signals either way",
+   "source": "Adzuna",
+   "sources": [
+    "Adzuna"
+   ],
+   "title": "Commercial Property Paralegal",
+   "url": "https://www.adzuna.co.uk/jobs/details/6024102241?utm_medium=api&utm_source=09275c04"
+  },
+  {
+   "category": "Legal Jobs",
+   "company": "Plummer Search",
+   "contract_raw": "",
+   "contract_type": "Not specified",
+   "description": "Role Summary A modern mid-sized property law firm in central London are actively looking to recruit three qualified Residential Conveyancing Lawyers (Licensed Conveyancer, Solicitor, Chartered Legal Executive) to join in Spring 2027 You will handle your own caseload (80-100 files) of residential conveyancing files with the support of your own designated Paralegal as part of a team. The caseload will be fixed to cover: sales and purchases (freehold and leasehold), transfer of equity and remortga…",
+   "experience_evidence": "",
+   "experience_level": "Not stated",
+   "expires": null,
+   "fingerprint": "conveyancer|plummer search",
+   "first_seen": "2026-12-29T07:22:11Z",
+   "hours": "Full-time",
+   "hours_raw": "Full-time",
+   "id": "adzuna:6023735973",
+   "ids": [
+    "adzuna:6023735973"
+   ],
+   "last_seen": "2026-12-29T07:22:11Z",
+   "links": {
+    "Adzuna": "https://www.adzuna.co.uk/jobs/details/6023735973?utm_medium=api&utm_source=09275c04"
+   },
+   "location": "Farringdon, Central London",
+   "policy_focus": false,
+   "posted": "2026-12-28",
+   "practice_area": "Property / Real Estate",
+   "salary": "£50,000 – £70,000",
+   "salary_estimated": false,
+   "salary_max": 70000.0,
+   "salary_min": 50000.0,
+   "score": 3,
+   "score_reason": "Base 3; no strong signals either way",
+   "source": "Adzuna",
+   "sources": [
+    "Adzuna"
+   ],
+   "title": "Conveyancer",
+   "url": "https://www.adzuna.co.uk/jobs/details/6023735973?utm_medium=api&utm_source=09275c04"
+  },
+  {
    "category": "",
    "company": "Plummer Search",
    "contract_raw": "Permanent",
@@ -17,7 +169,7 @@
    "ids": [
     "reed:57714380"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/residential-conveyancer/57714380"
    },
@@ -57,7 +209,7 @@
     "reed:57714378",
     "adzuna:6023735949"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6023735949?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/remote-conveyancer/57714378"
@@ -98,7 +250,7 @@
     "reed:57714379",
     "adzuna:6023735998"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6023735998?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/residential-property-solicitor/57714379"
@@ -138,7 +290,7 @@
    "ids": [
     "reed:57714381"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/conveyancing-lawyer/57714381"
    },
@@ -176,7 +328,7 @@
    "ids": [
     "adzuna:6021710371"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6021710371?utm_medium=api&utm_source=09275c04"
    },
@@ -214,7 +366,7 @@
    "ids": [
     "adzuna:6021701577"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6021701577?utm_medium=api&utm_source=09275c04"
    },
@@ -252,7 +404,7 @@
    "ids": [
     "adzuna:6021444403"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6021444403?utm_medium=api&utm_source=09275c04"
    },
@@ -292,7 +444,7 @@
     "reed:57712350",
     "adzuna:6021379760"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6021379760?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/commercial-property-senior-associate-leading-l500-high-value-property-specialist/57712350"
@@ -333,7 +485,7 @@
     "adzuna:5999682501",
     "adzuna:6021379744"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6021379744?utm_medium=api&utm_source=09275c04"
    },
@@ -372,7 +524,7 @@
     "adzuna:5999682337",
     "adzuna:6021379741"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6021379741?utm_medium=api&utm_source=09275c04"
    },
@@ -410,7 +562,7 @@
    "ids": [
     "reed:57712505"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/legal-recruitment-specialist-ftc/57712505"
    },
@@ -448,7 +600,7 @@
    "ids": [
     "adzuna:6019708916"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6019708916?utm_medium=api&utm_source=09275c04"
    },
@@ -486,7 +638,7 @@
    "ids": [
     "reed:57711015"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/pcp-mis-selling-lawyer/57711015"
    },
@@ -524,7 +676,7 @@
    "ids": [
     "reed:57710999"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/financial-claims-solicitor/57710999"
    },
@@ -562,7 +714,7 @@
    "ids": [
     "reed:57710993"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/financial-mis-selling-solicitor/57710993"
    },
@@ -600,7 +752,7 @@
    "ids": [
     "reed:57710970"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/financial-mis-selling-litigation-lawyer/57710970"
    },
@@ -638,7 +790,7 @@
    "ids": [
     "reed:57710964"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/financial-litigation-lawyer/57710964"
    },
@@ -676,7 +828,7 @@
    "ids": [
     "reed:57710965"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-finance-solicitor/57710965"
    },
@@ -714,7 +866,7 @@
    "ids": [
     "reed:57710936"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-finance-lawyer/57710936"
    },
@@ -752,7 +904,7 @@
    "ids": [
     "reed:57710909"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-department-financial-mis-selling/57710909"
    },
@@ -790,7 +942,7 @@
    "ids": [
     "reed:57710901"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-consumer-credit/57710901"
    },
@@ -828,7 +980,7 @@
    "ids": [
     "reed:57710893"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-financial-mis-selling-litigation/57710893"
    },
@@ -866,7 +1018,7 @@
    "ids": [
     "reed:57710886"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-pcp-claims/57710886"
    },
@@ -904,7 +1056,7 @@
    "ids": [
     "reed:57710887"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-finance-disputes-lawyer/57710887"
    },
@@ -942,7 +1094,7 @@
    "ids": [
     "reed:57710888"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-financial-litigation-solicitor/57710888"
    },
@@ -980,7 +1132,7 @@
    "ids": [
     "reed:57710882"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/pcp-claims-lawyer/57710882"
    },
@@ -1018,7 +1170,7 @@
    "ids": [
     "reed:57710878"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/pcp-lawyer/57710878"
    },
@@ -1056,7 +1208,7 @@
    "ids": [
     "reed:57710867"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-credit-claims-lawyer/57710867"
    },
@@ -1094,7 +1246,7 @@
    "ids": [
     "reed:57710868"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/motor-finance-claims-lawyer/57710868"
    },
@@ -1132,7 +1284,7 @@
    "ids": [
     "reed:57710852"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-finance-litigation-lawyer/57710852"
    },
@@ -1170,7 +1322,7 @@
    "ids": [
     "reed:57710842"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-financial-litigation-lawyer/57710842"
    },
@@ -1208,7 +1360,7 @@
    "ids": [
     "reed:57710831"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-credit-disputes-solicitor/57710831"
    },
@@ -1246,7 +1398,7 @@
    "ids": [
     "reed:57710823"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-consumer-credit-claims/57710823"
    },
@@ -1284,7 +1436,7 @@
    "ids": [
     "reed:57710817"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/financial-mis-selling-litigation-solicitor/57710817"
    },
@@ -1322,7 +1474,7 @@
    "ids": [
     "reed:57710786"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-finance-disputes-solicitor/57710786"
    },
@@ -1360,7 +1512,7 @@
    "ids": [
     "reed:57710776"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/financial-litigation-solicitor/57710776"
    },
@@ -1398,7 +1550,7 @@
    "ids": [
     "reed:57710759"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-legal-financial-claims/57710759"
    },
@@ -1436,7 +1588,7 @@
    "ids": [
     "reed:57710984"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-finance-litigation-solicitor/57710984"
    },
@@ -1474,7 +1626,7 @@
    "ids": [
     "reed:57710943"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/motor-finance-mis-selling-solicitor/57710943"
    },
@@ -1512,7 +1664,7 @@
    "ids": [
     "reed:57710933"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-motor-finance-claims/57710933"
    },
@@ -1550,7 +1702,7 @@
    "ids": [
     "reed:57710922"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-financial-litigation/57710922"
    },
@@ -1588,7 +1740,7 @@
    "ids": [
     "reed:57710899"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/pcp-litigation-solicitor/57710899"
    },
@@ -1626,7 +1778,7 @@
    "ids": [
     "reed:57710885"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-consumer-financial-litigation/57710885"
    },
@@ -1664,7 +1816,7 @@
    "ids": [
     "reed:57710874"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/pcp-litigation-lawyer/57710874"
    },
@@ -1702,7 +1854,7 @@
    "ids": [
     "reed:57710875"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-credit-litigation-lawyer/57710875"
    },
@@ -1740,7 +1892,7 @@
    "ids": [
     "reed:57710873"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/motor-finance-solicitor/57710873"
    },
@@ -1778,7 +1930,7 @@
    "ids": [
     "reed:57710843"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-credit-claims-solicitor/57710843"
    },
@@ -1816,7 +1968,7 @@
    "ids": [
     "reed:57710845"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-motor-finance-litigation/57710845"
    },
@@ -1854,7 +2006,7 @@
    "ids": [
     "reed:57710840"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-pcp/57710840"
    },
@@ -1892,7 +2044,7 @@
    "ids": [
     "reed:57710821"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-financial-claims-solicitor/57710821"
    },
@@ -1930,7 +2082,7 @@
    "ids": [
     "reed:57710818"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/pcp-claims-solicitor/57710818"
    },
@@ -1968,7 +2120,7 @@
    "ids": [
     "reed:57710820"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-consumer-finance-disputes/57710820"
    },
@@ -2006,7 +2158,7 @@
    "ids": [
     "reed:57710798"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/motor-finance-claims-solicitor/57710798"
    },
@@ -2044,7 +2196,7 @@
    "ids": [
     "reed:57710800"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-credit-lawyer/57710800"
    },
@@ -2082,7 +2234,7 @@
    "ids": [
     "reed:57710791"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-consumer-finance-litigation/57710791"
    },
@@ -2120,7 +2272,7 @@
    "ids": [
     "reed:57710789"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-pcp-mis-selling/57710789"
    },
@@ -2158,7 +2310,7 @@
    "ids": [
     "reed:57710787"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/motor-finance-lawyer/57710787"
    },
@@ -2196,7 +2348,7 @@
    "ids": [
     "reed:57710767"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-consumer-finance/57710767"
    },
@@ -2234,7 +2386,7 @@
    "ids": [
     "reed:57710998"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/financial-claims-lawyer/57710998"
    },
@@ -2272,7 +2424,7 @@
    "ids": [
     "reed:57710955"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-legal-motor-finance/57710955"
    },
@@ -2310,7 +2462,7 @@
    "ids": [
     "reed:57710942"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/pcp-solicitor/57710942"
    },
@@ -2348,7 +2500,7 @@
    "ids": [
     "reed:57710929"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/motor-finance-mis-selling-lawyer/57710929"
    },
@@ -2386,7 +2538,7 @@
    "ids": [
     "reed:57710916"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-motor-finance/57710916"
    },
@@ -2424,7 +2576,7 @@
    "ids": [
     "reed:57710891"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/motor-finance-litigation-lawyer/57710891"
    },
@@ -2462,7 +2614,7 @@
    "ids": [
     "reed:57710895"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/pcp-mis-selling-solicitor/57710895"
    },
@@ -2500,7 +2652,7 @@
    "ids": [
     "reed:57710881"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/motor-finance-litigation-solicitor/57710881"
    },
@@ -2538,7 +2690,7 @@
    "ids": [
     "reed:57710863"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-legal-consumer-finance/57710863"
    },
@@ -2576,7 +2728,7 @@
    "ids": [
     "reed:57710864"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-consumer-credit-litigation/57710864"
    },
@@ -2614,7 +2766,7 @@
    "ids": [
     "reed:57710851"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-credit-solicitor/57710851"
    },
@@ -2652,7 +2804,7 @@
    "ids": [
     "reed:57710847"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/financial-mis-selling-lawyer/57710847"
    },
@@ -2690,7 +2842,7 @@
    "ids": [
     "reed:57710828"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-consumer-financial-claims/57710828"
    },
@@ -2728,7 +2880,7 @@
    "ids": [
     "reed:57710825"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-department-financial-claims/57710825"
    },
@@ -2766,7 +2918,7 @@
    "ids": [
     "reed:57710807"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-financial-claims-lawyer/57710807"
    },
@@ -2804,7 +2956,7 @@
    "ids": [
     "reed:57710801"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-credit-litigation-solicitor/57710801"
    },
@@ -2842,7 +2994,7 @@
    "ids": [
     "reed:57710792"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/consumer-credit-disputes-lawyer/57710792"
    },
@@ -2880,7 +3032,7 @@
    "ids": [
     "reed:57710785"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-pcp-litigation/57710785"
    },
@@ -2918,7 +3070,7 @@
    "ids": [
     "adzuna:6018493356"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018493356?utm_medium=api&utm_source=09275c04"
    },
@@ -2956,7 +3108,7 @@
    "ids": [
     "reed:57709180"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/funds-paralegal/57709180"
    },
@@ -2994,7 +3146,7 @@
    "ids": [
     "reed:57709778"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/private-client-paralegal/57709778"
    },
@@ -3032,7 +3184,7 @@
    "ids": [
     "reed:57709761"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/commercial-disputes-paralegal/57709761"
    },
@@ -3070,7 +3222,7 @@
    "ids": [
     "reed:57709366"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-public-law-and-human-rights/57709366"
    },
@@ -3108,7 +3260,7 @@
    "ids": [
     "reed:57709345"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/paralegal-future-trainee-12-month-ftc/57709345"
    },
@@ -3146,7 +3298,7 @@
    "ids": [
     "reed:57709738"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/residential-conveyancing-paralegall/57709738"
    },
@@ -3185,7 +3337,7 @@
     "reed:57709885",
     "adzuna:6018619794"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018619794?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/commercial-property-senior-associate/57709885"
@@ -3225,7 +3377,7 @@
    "ids": [
     "adzuna:6018518782"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018518782?utm_medium=api&utm_source=09275c04"
    },
@@ -3263,7 +3415,7 @@
    "ids": [
     "adzuna:6018518774"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018518774?utm_medium=api&utm_source=09275c04"
    },
@@ -3301,7 +3453,7 @@
    "ids": [
     "adzuna:6018518773"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018518773?utm_medium=api&utm_source=09275c04"
    },
@@ -3339,7 +3491,7 @@
    "ids": [
     "adzuna:6018518778"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018518778?utm_medium=api&utm_source=09275c04"
    },
@@ -3377,7 +3529,7 @@
    "ids": [
     "adzuna:6018518772"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018518772?utm_medium=api&utm_source=09275c04"
    },
@@ -3453,7 +3605,7 @@
    "ids": [
     "adzuna:6018516213"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018516213?utm_medium=api&utm_source=09275c04"
    },
@@ -3492,7 +3644,7 @@
     "adzuna:6018510656",
     "adzuna:6018848273"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018510656?utm_medium=api&utm_source=09275c04"
    },
@@ -3568,7 +3720,7 @@
    "ids": [
     "adzuna:6018106619"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018106619?utm_medium=api&utm_source=09275c04"
    },
@@ -3606,7 +3758,7 @@
    "ids": [
     "adzuna:6018104622"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018104622?utm_medium=api&utm_source=09275c04"
    },
@@ -3644,7 +3796,7 @@
    "ids": [
     "reed:57708374"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/legal-personal-assistant/57708374"
    },
@@ -3682,7 +3834,7 @@
    "ids": [
     "adzuna:6018099125"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018099125?utm_medium=api&utm_source=09275c04"
    },
@@ -3721,7 +3873,7 @@
     "adzuna:6000770139",
     "adzuna:6018508257"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018508257?utm_medium=api&utm_source=09275c04"
    },
@@ -3759,7 +3911,7 @@
    "ids": [
     "adzuna:6017267211"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6017267211?utm_medium=api&utm_source=09275c04"
    },
@@ -3797,7 +3949,7 @@
    "ids": [
     "adzuna:6017267208"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6017267208?utm_medium=api&utm_source=09275c04"
    },
@@ -3835,7 +3987,7 @@
    "ids": [
     "reed:57707195"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/childcare-solicitor/57707195"
    },
@@ -3873,7 +4025,7 @@
    "ids": [
     "reed:57706103"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/private-client-solicitor/57706103"
    },
@@ -3911,7 +4063,7 @@
    "ids": [
     "reed:57703841"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/paralegal/57703841"
    },
@@ -3949,7 +4101,7 @@
    "ids": [
     "reed:57702695"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/property-paralegal/57702695"
    },
@@ -3988,7 +4140,7 @@
     "reed:57703865",
     "reed:57703856"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/conveyancing-paralegal/57703856"
    },
@@ -4026,7 +4178,7 @@
    "ids": [
     "reed:57703915"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/personal-injury-paralegal/57703915"
    },
@@ -4064,7 +4216,7 @@
    "ids": [
     "reed:57704357"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/new-build-paralegal/57704357"
    },
@@ -4102,7 +4254,7 @@
    "ids": [
     "adzuna:6016082705"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6016082705?utm_medium=api&utm_source=09275c04"
    },
@@ -4140,7 +4292,7 @@
    "ids": [
     "adzuna:6016082696"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6016082696?utm_medium=api&utm_source=09275c04"
    },
@@ -4178,7 +4330,7 @@
    "ids": [
     "adzuna:6016082667"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6016082667?utm_medium=api&utm_source=09275c04"
    },
@@ -4216,7 +4368,7 @@
    "ids": [
     "adzuna:6015625757"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6015625757?utm_medium=api&utm_source=09275c04"
    },
@@ -4255,7 +4407,7 @@
     "reed:57663234",
     "reed:57700975"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/stpd-legal-capital-market-advisory-lawyer-executive-director-smbc/57700975"
    },
@@ -4296,7 +4448,7 @@
     "reed:57651029",
     "reed:57703940"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/litigation-paralegal/57703940"
    },
@@ -4334,7 +4486,7 @@
    "ids": [
     "adzuna:6012175794"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6012175794?utm_medium=api&utm_source=09275c04"
    },
@@ -4372,7 +4524,7 @@
    "ids": [
     "adzuna:6012165963"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6012165963?utm_medium=api&utm_source=09275c04"
    },
@@ -4486,7 +4638,7 @@
    "ids": [
     "adzuna:6010988995"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6010988995?utm_medium=api&utm_source=09275c04"
    },
@@ -4524,7 +4676,7 @@
    "ids": [
     "adzuna:6010979830"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6010979830?utm_medium=api&utm_source=09275c04"
    },
@@ -4600,7 +4752,7 @@
    "ids": [
     "adzuna:6010960289"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6010960289?utm_medium=api&utm_source=09275c04"
    },
@@ -4638,7 +4790,7 @@
    "ids": [
     "adzuna:6009848308"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009848308?utm_medium=api&utm_source=09275c04"
    },
@@ -4714,7 +4866,7 @@
    "ids": [
     "reed:57698605"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-financial-claims/57698605"
    },
@@ -4752,7 +4904,7 @@
    "ids": [
     "adzuna:6010149335"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6010149335?utm_medium=api&utm_source=09275c04"
    },
@@ -4790,7 +4942,7 @@
    "ids": [
     "adzuna:6010149332"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6010149332?utm_medium=api&utm_source=09275c04"
    },
@@ -4828,7 +4980,7 @@
    "ids": [
     "adzuna:6009848295"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009848295?utm_medium=api&utm_source=09275c04"
    },
@@ -4866,7 +5018,7 @@
    "ids": [
     "reed:57698292"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/c40000-real-estate-paralegal-london/57698292"
    },
@@ -4904,7 +5056,7 @@
    "ids": [
     "reed:57697625"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/contracts-administrator/57697625"
    },
@@ -4942,7 +5094,7 @@
    "ids": [
     "adzuna:6010055527"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6010055527?utm_medium=api&utm_source=09275c04"
    },
@@ -4980,7 +5132,7 @@
    "ids": [
     "adzuna:6009940954"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009940954?utm_medium=api&utm_source=09275c04"
    },
@@ -5057,7 +5209,7 @@
     "adzuna:6009848316",
     "adzuna:6009719692"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009719692?utm_medium=api&utm_source=09275c04"
    },
@@ -5095,7 +5247,7 @@
    "ids": [
     "adzuna:6009848314"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009848314?utm_medium=api&utm_source=09275c04"
    },
@@ -5133,7 +5285,7 @@
    "ids": [
     "adzuna:6009785816"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009785816?utm_medium=api&utm_source=09275c04"
    },
@@ -5171,7 +5323,7 @@
    "ids": [
     "adzuna:6009511177"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009511177?utm_medium=api&utm_source=09275c04"
    },
@@ -5209,7 +5361,7 @@
    "ids": [
     "adzuna:6009501112"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009501112?utm_medium=api&utm_source=09275c04"
    },
@@ -5247,7 +5399,7 @@
    "ids": [
     "adzuna:6009490140"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6009490140?utm_medium=api&utm_source=09275c04"
    },
@@ -5324,7 +5476,7 @@
     "adzuna:6008701699",
     "adzuna:6018493335"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6008701699?utm_medium=api&utm_source=09275c04"
    },
@@ -5362,7 +5514,7 @@
    "ids": [
     "reed:57693291"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/paralegal-real-estate-transactional/57693291"
    },
@@ -5438,7 +5590,7 @@
    "ids": [
     "adzuna:6008623926"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6008623926?utm_medium=api&utm_source=09275c04"
    },
@@ -5476,7 +5628,7 @@
    "ids": [
     "adzuna:6008067885"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6008067885?utm_medium=api&utm_source=09275c04"
    },
@@ -5514,7 +5666,7 @@
    "ids": [
     "adzuna:6007623138"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6007623138?utm_medium=api&utm_source=09275c04"
    },
@@ -5554,7 +5706,7 @@
     "reed:57692214",
     "reed:57693695"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/employment-lawyer/57693695"
    },
@@ -5595,7 +5747,7 @@
     "reed:57692213",
     "reed:57693694"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/employment-solicitor/57693694"
    },
@@ -5634,7 +5786,7 @@
     "reed:57692219",
     "reed:57693699"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/in-house-counsel-employment/57693699"
    },
@@ -5674,7 +5826,7 @@
     "reed:57692217",
     "reed:57693697"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/head-of-employment/57692215"
    },
@@ -5713,7 +5865,7 @@
     "reed:57692211",
     "reed:57693690"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/employment-lawyer-head-of-department/57693690"
    },
@@ -5752,7 +5904,7 @@
     "reed:57692216",
     "reed:57693696"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/legal-counsel-employment/57693696"
    },
@@ -5828,9 +5980,9 @@
    "ids": [
     "adzuna:6006138156"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/6006138156?se=cnQurQ8D8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=09275c04&v=665E19F117B3DED7DE9B7243D086D53D1FCD13A1"
+    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/6006138156?se=Oppsl1gD8hG9vJAimoYa7w&utm_medium=api&utm_source=09275c04&v=665E19F117B3DED7DE9B7243D086D53D1FCD13A1"
    },
    "location": "London, UK",
    "policy_focus": false,
@@ -5847,7 +5999,7 @@
     "Adzuna"
    ],
    "title": "Solicitor/CILEX or Equivalent Grade C/B - Aspire (London Cheapside)",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6006138156?se=cnQurQ8D8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=09275c04&v=665E19F117B3DED7DE9B7243D086D53D1FCD13A1"
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6006138156?se=Oppsl1gD8hG9vJAimoYa7w&utm_medium=api&utm_source=09275c04&v=665E19F117B3DED7DE9B7243D086D53D1FCD13A1"
   },
   {
    "category": "Legal Jobs",
@@ -5866,9 +6018,9 @@
    "ids": [
     "adzuna:6006131967"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/6006131967?se=cnQurQ8D8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=09275c04&v=D324F6717DF00674650AC0F7447EA0BF4E4A9F4B"
+    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/6006131967?se=Oppsl1gD8hG9vJAimoYa7w&utm_medium=api&utm_source=09275c04&v=D324F6717DF00674650AC0F7447EA0BF4E4A9F4B"
    },
    "location": "Shortlands, Bromley",
    "policy_focus": false,
@@ -5885,7 +6037,7 @@
     "Adzuna"
    ],
    "title": "Case Process Paralegal",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6006131967?se=cnQurQ8D8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=09275c04&v=D324F6717DF00674650AC0F7447EA0BF4E4A9F4B"
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6006131967?se=Oppsl1gD8hG9vJAimoYa7w&utm_medium=api&utm_source=09275c04&v=D324F6717DF00674650AC0F7447EA0BF4E4A9F4B"
   },
   {
    "category": "Legal Jobs",
@@ -5905,7 +6057,7 @@
     "reed:57690535",
     "adzuna:6018518768"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6018518768?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/paralegal-property-litigation-department/57690535"
@@ -5945,7 +6097,7 @@
    "ids": [
     "adzuna:6006911758"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6006911758?utm_medium=api&utm_source=09275c04"
    },
@@ -5983,7 +6135,7 @@
    "ids": [
     "adzuna:6006170117"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6006170117?utm_medium=api&utm_source=09275c04"
    },
@@ -6022,7 +6174,7 @@
     "adzuna:6006011153",
     "adzuna:6006164165"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6006011153?utm_medium=api&utm_source=09275c04"
    },
@@ -6045,46 +6197,6 @@
   },
   {
    "category": "Legal Jobs",
-   "company": "Jameson Legal",
-   "contract_raw": "contract",
-   "contract_type": "Contract",
-   "description": "One of the most respected law firms in the UK are looking for a highly capable and educated Construction Litigation Paralegal to join their London office on a hybrid basis. The role will involve supporting the Partner whose core work involves the Construction, Energy and Finance industry. To be considered for this role, applicants must: Have exemplary academics, including a bare minimum 2:1 LLB from a Top University and successful completion of the LPC (exceptional candidates who have completed…",
-   "experience_evidence": "",
-   "experience_level": "Not stated",
-   "expires": null,
-   "fingerprint": "construction litigation paralegal possible tc|jameson",
-   "first_seen": "2026-11-28T08:00:24Z",
-   "hours": "",
-   "hours_raw": "",
-   "id": "adzuna:5981237752",
-   "ids": [
-    "adzuna:5981237752",
-    "adzuna:5983869035",
-    "adzuna:6005681437"
-   ],
-   "last_seen": "2026-12-26T01:18:18Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/details/6005681437?utm_medium=api&utm_source=09275c04"
-   },
-   "location": "The City, Central London",
-   "policy_focus": false,
-   "posted": "2026-12-16",
-   "practice_area": "Construction",
-   "salary": "£56,278 (est.)",
-   "salary_estimated": true,
-   "salary_max": 56278.15,
-   "salary_min": 56278.15,
-   "score": 4,
-   "score_reason": "Base 3; +1 career-friendly (hybrid)",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Construction Litigation Paralegal (Possible TC)",
-   "url": "https://www.adzuna.co.uk/jobs/details/6005681437?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Legal Jobs",
    "company": "G2 Legal Limited",
    "contract_raw": "Permanent",
    "contract_type": "Permanent",
@@ -6102,7 +6214,7 @@
     "adzuna:6005400206",
     "adzuna:6006340085"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6005400206?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/trade-mark-paralegal/57687413"
@@ -6180,7 +6292,7 @@
    "ids": [
     "reed:57686677"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/conveyancing-fee-earner/57686677"
    },
@@ -6371,7 +6483,7 @@
     "adzuna:6004141669",
     "adzuna:6018500217"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6004141669?utm_medium=api&utm_source=09275c04"
    },
@@ -6409,7 +6521,7 @@
    "ids": [
     "reed:57684108"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/up-to-55000-cipa-patent-paralegal-12-month-ftc/57684108"
    },
@@ -6447,7 +6559,7 @@
    "ids": [
     "adzuna:6003664193"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6003664193?utm_medium=api&utm_source=09275c04"
    },
@@ -6486,7 +6598,7 @@
     "adzuna:6003143098",
     "adzuna:6018500215"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6003143098?utm_medium=api&utm_source=09275c04"
    },
@@ -6524,7 +6636,7 @@
    "ids": [
     "adzuna:6003075443"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6003075443?utm_medium=api&utm_source=09275c04"
    },
@@ -6562,7 +6674,7 @@
    "ids": [
     "adzuna:6003075445"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6003075445?utm_medium=api&utm_source=09275c04"
    },
@@ -6600,7 +6712,7 @@
    "ids": [
     "adzuna:6003075442"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6003075442?utm_medium=api&utm_source=09275c04"
    },
@@ -6638,7 +6750,7 @@
    "ids": [
     "adzuna:6003075446"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6003075446?utm_medium=api&utm_source=09275c04"
    },
@@ -6676,7 +6788,7 @@
    "ids": [
     "adzuna:6001968048"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6001968048?utm_medium=api&utm_source=09275c04"
    },
@@ -6714,7 +6826,7 @@
    "ids": [
     "adzuna:6002356545"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6002356545?utm_medium=api&utm_source=09275c04"
    },
@@ -6752,7 +6864,7 @@
    "ids": [
     "adzuna:6002332634"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6002332634?utm_medium=api&utm_source=09275c04"
    },
@@ -6790,7 +6902,7 @@
    "ids": [
     "adzuna:6002312243"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6002312243?utm_medium=api&utm_source=09275c04"
    },
@@ -6828,7 +6940,7 @@
    "ids": [
     "adzuna:6001484174"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6001484174?utm_medium=api&utm_source=09275c04"
    },
@@ -6866,9 +6978,9 @@
    "ids": [
     "adzuna:6000989209"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/6000989209?se=cnQurQ8D8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=09275c04&v=3DC1F9A7BEF9C1CF3D47EB3FE4DC7E5FAC151577"
+    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/6000989209?se=Oppsl1gD8hG9vJAimoYa7w&utm_medium=api&utm_source=09275c04&v=3DC1F9A7BEF9C1CF3D47EB3FE4DC7E5FAC151577"
    },
    "location": "London, UK",
    "policy_focus": false,
@@ -6885,7 +6997,7 @@
     "Adzuna"
    ],
    "title": "Aspire Law - Paralegal",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6000989209?se=cnQurQ8D8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=09275c04&v=3DC1F9A7BEF9C1CF3D47EB3FE4DC7E5FAC151577"
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6000989209?se=Oppsl1gD8hG9vJAimoYa7w&utm_medium=api&utm_source=09275c04&v=3DC1F9A7BEF9C1CF3D47EB3FE4DC7E5FAC151577"
   },
   {
    "category": "Legal Jobs",
@@ -6905,7 +7017,7 @@
     "adzuna:6000977880",
     "adzuna:6018500213"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6000977880?utm_medium=api&utm_source=09275c04"
    },
@@ -6944,7 +7056,7 @@
     "adzuna:6000977873",
     "adzuna:6018500214"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6000977873?utm_medium=api&utm_source=09275c04"
    },
@@ -6983,7 +7095,7 @@
     "adzuna:6000977900",
     "adzuna:6018500210"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6000977900?utm_medium=api&utm_source=09275c04"
    },
@@ -7022,7 +7134,7 @@
     "adzuna:6000977883",
     "adzuna:6018493324"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6000977883?utm_medium=api&utm_source=09275c04"
    },
@@ -7099,7 +7211,7 @@
     "adzuna:6000770140",
     "adzuna:6018500216"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6000770140?utm_medium=api&utm_source=09275c04"
    },
@@ -7177,7 +7289,7 @@
     "adzuna:6000977618",
     "adzuna:6018493027"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6000977618?utm_medium=api&utm_source=09275c04"
    },
@@ -7253,7 +7365,7 @@
    "ids": [
     "adzuna:5999342102"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5999342102?utm_medium=api&utm_source=09275c04"
    },
@@ -7291,9 +7403,9 @@
    "ids": [
     "adzuna:5999348467"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/5999348467?se=cnQurQ8D8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=09275c04&v=08B45E1759919CDE90063143A69C23C363C376DF"
+    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/5999348467?se=2GO3mVgD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=09275c04&v=08B45E1759919CDE90063143A69C23C363C376DF"
    },
    "location": "London, UK",
    "policy_focus": false,
@@ -7310,7 +7422,7 @@
     "Adzuna"
    ],
    "title": "Paralegal – Aspire (London Cheapside)",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/5999348467?se=cnQurQ8D8hG2b-p5ZLn6Ew&utm_medium=api&utm_source=09275c04&v=08B45E1759919CDE90063143A69C23C363C376DF"
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5999348467?se=2GO3mVgD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=09275c04&v=08B45E1759919CDE90063143A69C23C363C376DF"
   },
   {
    "category": "",
@@ -7329,7 +7441,7 @@
    "ids": [
     "reed:57679194"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/legal-client-enquiries-relationship-manager/57679194"
    },
@@ -7367,7 +7479,7 @@
    "ids": [
     "reed:57676749"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/c45000--patent-paralegal-london/57676749"
    },
@@ -7405,7 +7517,7 @@
    "ids": [
     "reed:57678247"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/property-law-legal-assistant/57678247"
    },
@@ -7443,7 +7555,7 @@
    "ids": [
     "reed:57679106"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/document-reviewer/57679106"
    },
@@ -7482,7 +7594,7 @@
     "adzuna:6000045792",
     "adzuna:6018493333"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/6000045792?utm_medium=api&utm_source=09275c04"
    },
@@ -7521,7 +7633,7 @@
     "adzuna:5999881779",
     "adzuna:6018493329"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5999881779?utm_medium=api&utm_source=09275c04"
    },
@@ -7559,7 +7671,7 @@
    "ids": [
     "adzuna:5999576530"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5999576530?utm_medium=api&utm_source=09275c04"
    },
@@ -7635,7 +7747,7 @@
    "ids": [
     "adzuna:5999352358"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5999352358?utm_medium=api&utm_source=09275c04"
    },
@@ -7712,7 +7824,7 @@
     "adzuna:5997825447",
     "adzuna:5998834309"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5998834309?utm_medium=api&utm_source=09275c04"
    },
@@ -7750,7 +7862,7 @@
    "ids": [
     "reed:57671985"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/contracts-manager/57671985"
    },
@@ -7867,7 +7979,7 @@
    "ids": [
     "reed:57669472"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/intellectual-property-paralegal--london/57669472"
    },
@@ -7906,7 +8018,7 @@
     "adzuna:5997956345",
     "adzuna:6016082691"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5997956345?utm_medium=api&utm_source=09275c04"
    },
@@ -8020,7 +8132,7 @@
    "ids": [
     "adzuna:5996796416"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5996796416?utm_medium=api&utm_source=09275c04"
    },
@@ -8058,7 +8170,7 @@
    "ids": [
     "reed:57667692"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/paralegal-property/57667692"
    },
@@ -8097,7 +8209,7 @@
     "reed:57666774",
     "adzuna:5996464418"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5996464418?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/paralegal/57666774"
@@ -8138,7 +8250,7 @@
     "reed:57665374",
     "reed:57709774"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/real-estate-paralegal/57665374"
    },
@@ -8176,7 +8288,7 @@
    "ids": [
     "reed:57665489"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/paralegal-claims-handler-temp/57665489"
    },
@@ -8214,7 +8326,7 @@
    "ids": [
     "adzuna:5996464400"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5996464400?utm_medium=api&utm_source=09275c04"
    },
@@ -8366,7 +8478,7 @@
    "ids": [
     "adzuna:5995835028"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5995835028?utm_medium=api&utm_source=09275c04"
    },
@@ -8442,7 +8554,7 @@
    "ids": [
     "adzuna:5995808533"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5995808533?utm_medium=api&utm_source=09275c04"
    },
@@ -8481,7 +8593,7 @@
     "adzuna:5994486979",
     "adzuna:5995331673"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5995331673?utm_medium=api&utm_source=09275c04"
    },
@@ -8519,7 +8631,7 @@
    "ids": [
     "adzuna:5994832373"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5994832373?utm_medium=api&utm_source=09275c04"
    },
@@ -8556,9 +8668,10 @@
    "id": "reed:57661637",
    "ids": [
     "reed:57661637",
-    "adzuna:5995404490"
+    "adzuna:5995404490",
+    "adzuna:6024139665"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5995404490?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/corporate-lawyer/57661637"
@@ -8598,7 +8711,7 @@
    "ids": [
     "reed:57659929"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/family-solicitor/57659929"
    },
@@ -8637,7 +8750,7 @@
     "reed:57662206",
     "reed:57714303"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/corporate-lawyer/57662206"
    },
@@ -8713,7 +8826,7 @@
    "ids": [
     "adzuna:5994667227"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5994667227?utm_medium=api&utm_source=09275c04"
    },
@@ -8751,7 +8864,7 @@
    "ids": [
     "adzuna:5994667215"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5994667215?utm_medium=api&utm_source=09275c04"
    },
@@ -8827,7 +8940,7 @@
    "ids": [
     "adzuna:5993630497"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5993630497?utm_medium=api&utm_source=09275c04"
    },
@@ -8865,7 +8978,7 @@
    "ids": [
     "reed:57655631"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/paralegal/57655631"
    },
@@ -8903,7 +9016,7 @@
    "ids": [
     "reed:57656067"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/senior-private-client-solicitor/57656067"
    },
@@ -8941,7 +9054,7 @@
    "ids": [
     "reed:57656020"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/graduate-recruitment-consultant-2026-grads/57656020"
    },
@@ -8979,7 +9092,7 @@
    "ids": [
     "adzuna:5992227018"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5992227018?utm_medium=api&utm_source=09275c04"
    },
@@ -9017,7 +9130,7 @@
    "ids": [
     "adzuna:5992221770"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5992221770?utm_medium=api&utm_source=09275c04"
    },
@@ -9131,7 +9244,7 @@
    "ids": [
     "adzuna:5990951430"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5990951430?utm_medium=api&utm_source=09275c04"
    },
@@ -9245,7 +9358,7 @@
    "ids": [
     "adzuna:5989938519"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5989938519?utm_medium=api&utm_source=09275c04"
    },
@@ -9283,7 +9396,7 @@
    "ids": [
     "reed:57649334"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/up-to-40000-commercial-property-paralegal--london/57649334"
    },
@@ -9321,7 +9434,7 @@
    "ids": [
     "adzuna:5989456462"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5989456462?utm_medium=api&utm_source=09275c04"
    },
@@ -9359,7 +9472,7 @@
    "ids": [
     "adzuna:5989401060"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5989401060?utm_medium=api&utm_source=09275c04"
    },
@@ -9397,7 +9510,7 @@
    "ids": [
     "reed:57647666"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/family-paralegal/57647666"
    },
@@ -9435,7 +9548,7 @@
    "ids": [
     "adzuna:5987614516"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5987614516?utm_medium=api&utm_source=09275c04"
    },
@@ -9512,7 +9625,7 @@
    "ids": [
     "adzuna:5987176680"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5987176680?utm_medium=api&utm_source=09275c04"
    },
@@ -9552,7 +9665,7 @@
     "adzuna:5986342020",
     "reed:57693554"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5986342020?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/property-litigation-associate-solicitor/57693554"
@@ -9592,7 +9705,7 @@
    "ids": [
     "reed:57641801"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/residential-conveyancing-lawyer/57641801"
    },
@@ -9668,7 +9781,7 @@
    "ids": [
     "adzuna:5985996180"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5985996180?utm_medium=api&utm_source=09275c04"
    },
@@ -9706,7 +9819,7 @@
    "ids": [
     "adzuna:5985983543"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5985983543?utm_medium=api&utm_source=09275c04"
    },
@@ -9744,7 +9857,7 @@
    "ids": [
     "adzuna:5985613348"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5985613348?utm_medium=api&utm_source=09275c04"
    },
@@ -9821,7 +9934,7 @@
     "reed:57629433",
     "adzuna:5984724747"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5984724747?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/post-completion-paralegal/57629433"
@@ -9902,7 +10015,7 @@
    "ids": [
     "reed:57628758"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/business-manager/57628758"
    },
@@ -10019,7 +10132,7 @@
    "ids": [
     "adzuna:5985107909"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5985107909?utm_medium=api&utm_source=09275c04"
    },
@@ -10247,9 +10360,9 @@
    "ids": [
     "adzuna:5983698771"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/5983698771?se=XofIrw8D8hGZYdK6z4Ms1g&utm_medium=api&utm_source=09275c04&v=0AF381E9AE6E764AF39B52A5A7FBA405D7C4DCA9"
+    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/5983698771?se=2GO3mVgD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=09275c04&v=0AF381E9AE6E764AF39B52A5A7FBA405D7C4DCA9"
    },
    "location": "London, UK",
    "policy_focus": false,
@@ -10266,7 +10379,7 @@
     "Adzuna"
    ],
    "title": "Contract Review Paralegal / Contract Analyst (Procurement) - G MASS Consulting",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/5983698771?se=XofIrw8D8hGZYdK6z4Ms1g&utm_medium=api&utm_source=09275c04&v=0AF381E9AE6E764AF39B52A5A7FBA405D7C4DCA9"
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/5983698771?se=2GO3mVgD8hGLVdSsIL7_IQ&utm_medium=api&utm_source=09275c04&v=0AF381E9AE6E764AF39B52A5A7FBA405D7C4DCA9"
   },
   {
    "category": "",
@@ -10285,7 +10398,7 @@
    "ids": [
     "reed:57626571"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/private-client-legal-assistant/57626571"
    },
@@ -10324,7 +10437,7 @@
     "adzuna:5983476094",
     "reed:57709874"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5983476094?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/residential-property-senior-associate/57709874"
@@ -10364,7 +10477,7 @@
    "ids": [
     "adzuna:5983281879"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5983281879?utm_medium=api&utm_source=09275c04"
    },
@@ -10402,7 +10515,7 @@
    "ids": [
     "adzuna:5983258376"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5983258376?utm_medium=api&utm_source=09275c04"
    },
@@ -10479,7 +10592,7 @@
     "reed:57624114",
     "adzuna:5983569769"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5983569769?utm_medium=api&utm_source=09275c04",
     "Reed": "https://www.reed.co.uk/jobs/data-privacy-analyst-asset-management-12-month-contract/57624114"
@@ -10557,7 +10670,7 @@
    "ids": [
     "adzuna:5982518836"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5982518836?utm_medium=api&utm_source=09275c04"
    },
@@ -10595,7 +10708,7 @@
    "ids": [
     "reed:57622411"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/private-equity-paralegal/57622411"
    },
@@ -10633,7 +10746,7 @@
    "ids": [
     "reed:57622409"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Reed": "https://www.reed.co.uk/jobs/funds-paralegal-us-firm/57622409"
    },
@@ -10672,7 +10785,7 @@
     "adzuna:5982700878",
     "adzuna:6018493345"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5982700878?utm_medium=api&utm_source=09275c04"
    },
@@ -10710,7 +10823,7 @@
    "ids": [
     "adzuna:5982530990"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5982530990?utm_medium=api&utm_source=09275c04"
    },
@@ -10748,7 +10861,7 @@
    "ids": [
     "adzuna:5982530245"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5982530245?utm_medium=api&utm_source=09275c04"
    },
@@ -10786,7 +10899,7 @@
    "ids": [
     "adzuna:5982517167"
    ],
-   "last_seen": "2026-12-28T22:40:14Z",
+   "last_seen": "2026-12-29T07:22:11Z",
    "links": {
     "Adzuna": "https://www.adzuna.co.uk/jobs/details/5982517167?utm_medium=api&utm_source=09275c04"
    },
@@ -10806,354 +10919,12 @@
    ],
    "title": "Paralegal",
    "url": "https://www.adzuna.co.uk/jobs/details/5982517167?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Legal Jobs",
-   "company": "MSD",
-   "contract_raw": "",
-   "contract_type": "Not specified",
-   "description": "Job Description We are seeking a highly organized and detail-oriented in-house Paralegal to join our friendly European patent department legal team based in Moorgate, London. This position will work with European patent attorneys, Administrative Associates and UK, US, and NL paralegals within the Offices of General Counsel (OGC), to enable the efficient and effective delivery of patent legal services to our business and functional partners. This role will report directly to the Manager of the P…",
-   "experience_evidence": "",
-   "experience_level": "Not stated",
-   "expires": null,
-   "fingerprint": "patent paralegal|msd",
-   "first_seen": "2026-11-29T07:40:17Z",
-   "hours": "Full-time",
-   "hours_raw": "Full-time",
-   "id": "adzuna:5981656665",
-   "ids": [
-    "adzuna:5981656665"
-   ],
-   "last_seen": "2026-12-13T09:09:33Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/details/5981656665?utm_medium=api&utm_source=09275c04"
-   },
-   "location": "London, UK",
-   "policy_focus": false,
-   "posted": "2026-11-28",
-   "practice_area": "Intellectual Property",
-   "salary": "£47,820 (est.)",
-   "salary_estimated": true,
-   "salary_max": 47820.12,
-   "salary_min": 47820.12,
-   "score": 3,
-   "score_reason": "Base 3; no strong signals either way",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Patent Paralegal",
-   "url": "https://www.adzuna.co.uk/jobs/details/5981656665?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Admin Jobs",
-   "company": "Markel",
-   "contract_raw": "",
-   "contract_type": "Not specified",
-   "description": "Underwriting Administrator Croydon | Starting salary 5% Bonus Excellent Benefits Hybrid Working | 3 Days in the Office | Monday-Friday, 9am-5pm Looking for more than just another administration role? At Markel, we're looking for an organised, detail-focused professional to join our specialist After the Event (ATE) insurance team. This is a fantastic opportunity for someone with experience in legal administration, insurance, claims, underwriting support or professional services administration …",
-   "experience_evidence": "",
-   "experience_level": "Not stated",
-   "expires": null,
-   "fingerprint": "underwriting administrator|markel",
-   "first_seen": "2026-11-29T07:40:17Z",
-   "hours": "Full-time",
-   "hours_raw": "Full-time",
-   "id": "adzuna:5981645342",
-   "ids": [
-    "adzuna:5981645342"
-   ],
-   "last_seen": "2026-12-11T07:39:32Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/details/5981645342?utm_medium=api&utm_source=09275c04"
-   },
-   "location": "Croydon, London",
-   "policy_focus": false,
-   "posted": "2026-11-28",
-   "practice_area": "Insurance",
-   "salary": "£40,456 (est.)",
-   "salary_estimated": true,
-   "salary_max": 40456.35,
-   "salary_min": 40456.35,
-   "score": 4,
-   "score_reason": "Base 3; +1 career-friendly (hybrid)",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Underwriting Administrator",
-   "url": "https://www.adzuna.co.uk/jobs/details/5981645342?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Legal Jobs",
-   "company": "Brett Wilson LLP",
-   "contract_raw": "",
-   "contract_type": "Not specified",
-   "description": "Job description An excellent opportunity for an experienced paralegal/administrator to provide support to a team specialising in criminal defence and professional disciplinary law. The successful applicant will assist a partner and three qualified lawyers. The role will entail responsibility for the administration of the department as well the provision of paralegal support. Applicants must have experience of working as a paralegal and a real interest in this area of law. They should be accompl…",
-   "experience_evidence": "an experienced paralegal",
-   "experience_level": "Experience required",
-   "expires": null,
-   "fingerprint": "administrator paralegal criminal defence and professional disciplinary|brett wilson",
-   "first_seen": "2026-11-28T17:38:22Z",
-   "hours": "Full-time",
-   "hours_raw": "Full-time",
-   "id": "adzuna:5981655717",
-   "ids": [
-    "adzuna:5981655717"
-   ],
-   "last_seen": "2026-12-28T22:40:14Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/details/5981655717?utm_medium=api&utm_source=09275c04"
-   },
-   "location": "Farringdon, Central London",
-   "policy_focus": false,
-   "posted": "2026-11-28",
-   "practice_area": "Crime",
-   "salary": "£28,369 (est.)",
-   "salary_estimated": true,
-   "salary_max": 28369.36,
-   "salary_min": 28369.36,
-   "score": 3,
-   "score_reason": "Base 3; no strong signals either way",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Administrator/Paralegal, Criminal Defence and Professional Disciplinary",
-   "url": "https://www.adzuna.co.uk/jobs/details/5981655717?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Customer Services Jobs",
-   "company": "Epiq",
-   "contract_raw": "",
-   "contract_type": "Not specified",
-   "description": "At Epiq , your work contributes to complex, global legal outcomes. You’ll join a values‑driven community where integrity guides decisions, relentless service sets the bar, and we thrive on big challenges together. We invest in your growth with enterprise‑wide learning and mobility. We celebrate who you are, and we respect life beyond work with flexibility that’s recognized externally. Enabled by modern platforms and AI, you’ll do the most meaningful work of your career and see your impact at sc…",
-   "experience_evidence": "",
-   "experience_level": "Not stated",
-   "expires": null,
-   "fingerprint": "client services senior project manager|epiq",
-   "first_seen": "2026-11-28T17:38:22Z",
-   "hours": "Full-time",
-   "hours_raw": "Full-time",
-   "id": "adzuna:5981652902",
-   "ids": [
-    "adzuna:5981652902"
-   ],
-   "last_seen": "2026-12-28T22:40:14Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/details/5981652902?utm_medium=api&utm_source=09275c04"
-   },
-   "location": "London, UK",
-   "policy_focus": false,
-   "posted": "2026-11-28",
-   "practice_area": "General / Not specified",
-   "salary": "£62,559 (est.)",
-   "salary_estimated": true,
-   "salary_max": 62558.87,
-   "salary_min": 62558.87,
-   "score": 3,
-   "score_reason": "Base 3; no strong signals either way",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Client Services Senior Project Manager",
-   "url": "https://www.adzuna.co.uk/jobs/details/5981652902?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Legal Jobs",
-   "company": "Maucher Jenkins",
-   "contract_raw": "permanent",
-   "contract_type": "Permanent",
-   "description": "An exciting opportunity has arisen at Maucher Jenkins for a dedicated Patents Secretary to join our London office. ​ ​ Key responsibilities: ​ Joining our existing team of friendly and hard working secretaries, you will provide the highest standards of assistance to our busy Partners and fee earners. ​ Duties will include: ​ Preparing correspondence and other documents; Communicating with clients, agents, etc; Providing bespoke support to meet particular client needs, including using client doc…",
-   "experience_evidence": "",
-   "experience_level": "Not stated",
-   "expires": null,
-   "fingerprint": "patent secretary|maucher jenkins",
-   "first_seen": "2026-11-28T17:38:22Z",
-   "hours": "Full-time",
-   "hours_raw": "Full-time",
-   "id": "adzuna:5981652676",
-   "ids": [
-    "adzuna:5981652676"
-   ],
-   "last_seen": "2026-12-25T01:25:47Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/details/5981652676?utm_medium=api&utm_source=09275c04"
-   },
-   "location": "London, UK",
-   "policy_focus": false,
-   "posted": "2026-11-28",
-   "practice_area": "Intellectual Property",
-   "salary": "£37,391 (est.)",
-   "salary_estimated": true,
-   "salary_max": 37391.11,
-   "salary_min": 37391.11,
-   "score": 3,
-   "score_reason": "Base 3; no strong signals either way",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Patent Secretary",
-   "url": "https://www.adzuna.co.uk/jobs/details/5981652676?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Legal Jobs",
-   "company": "Osborne Clarke",
-   "contract_raw": "",
-   "contract_type": "Not specified",
-   "description": "\"The team stands out for its deep understanding and its practical and commercially minded approach. The lawyers are technically excellent, highly responsive and solutions focused.\" – Chambers & Partners We have an exciting opportunity for a lawyer to join our market leading Financial Institutions Group at Senior Associate level, focussing on Financial Services Regulation. You will join an ambitious team and play a key role in shaping the future of the practice. The practice Our highly regarded …",
-   "experience_evidence": "",
-   "experience_level": "Not stated",
-   "expires": null,
-   "fingerprint": "financial services regulatory senior associate|osborne clarke",
-   "first_seen": "2026-11-28T17:38:22Z",
-   "hours": "",
-   "hours_raw": "",
-   "id": "adzuna:5981651601",
-   "ids": [
-    "adzuna:5981651601"
-   ],
-   "last_seen": "2026-12-28T22:40:14Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/details/5981651601?utm_medium=api&utm_source=09275c04"
-   },
-   "location": "London, UK",
-   "policy_focus": true,
-   "posted": "2026-11-28",
-   "practice_area": "Regulatory",
-   "salary": "£93,101 (est.)",
-   "salary_estimated": true,
-   "salary_max": 93100.86,
-   "salary_min": 93100.86,
-   "score": 4,
-   "score_reason": "Base 3; +1 public/policy (regulatory)",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Financial Services (Regulatory) Senior Associate",
-   "url": "https://www.adzuna.co.uk/jobs/details/5981651601?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Legal Jobs",
-   "company": "Phillips Auctioneers LLC",
-   "contract_raw": "",
-   "contract_type": "Not specified",
-   "description": "This position sits within Phillips’ Legal team and supports them in handling the compliance function for the Phillips Group globally. The role combines hands-on compliance work – in the fields of anti-money laundering, sanctions, data protection and the prevention of fraud – as well as developing the Group’s compliance policies and rolling out training. The role will also support the legal team and HR function with contract work and legal research. Based in the London office and working with co…",
-   "experience_evidence": "",
-   "experience_level": "Not stated",
-   "expires": null,
-   "fingerprint": "compliance officer paralegal|phillips auctioneers llc",
-   "first_seen": "2026-11-28T17:38:22Z",
-   "hours": "Full-time",
-   "hours_raw": "Full-time",
-   "id": "adzuna:5981645952",
-   "ids": [
-    "adzuna:5981645952"
-   ],
-   "last_seen": "2026-12-16T08:41:16Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/details/5981645952?utm_medium=api&utm_source=09275c04"
-   },
-   "location": "Oxford Circus, Central London",
-   "policy_focus": false,
-   "posted": "2026-11-28",
-   "practice_area": "Regulatory",
-   "salary": "£34,894 (est.)",
-   "salary_estimated": true,
-   "salary_max": 34893.58,
-   "salary_min": 34893.58,
-   "score": 3,
-   "score_reason": "Base 3; no strong signals either way",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Compliance Officer (Paralegal)",
-   "url": "https://www.adzuna.co.uk/jobs/details/5981645952?utm_medium=api&utm_source=09275c04"
-  },
-  {
-   "category": "Legal Jobs",
-   "company": "Clyde & Co",
-   "contract_raw": "",
-   "contract_type": "Not specified",
-   "description": "Role: Paralegal Department: Real Estate & Infrastructure Finance Location: London The Team Our Real Estate & Infrastructure Finance team advises lenders, borrowers, investors and developers on a broad range of UK and cross-border financing transactions. The team acts on complex real estate investment and development financings, structured finance transactions and major infrastructure projects across sectors including digital infrastructure, renewable energy and transportation. Transactions are …",
-   "experience_evidence": "",
-   "experience_level": "Not stated",
-   "expires": null,
-   "fingerprint": "paralegal real estate finance|clyde",
-   "first_seen": "2026-11-28T17:38:22Z",
-   "hours": "Full-time",
-   "hours_raw": "Full-time",
-   "id": "adzuna:5981637885",
-   "ids": [
-    "adzuna:5981637885"
-   ],
-   "last_seen": "2026-12-06T07:49:31Z",
-   "links": {
-    "Adzuna": "https://www.adzuna.co.uk/jobs/land/ad/5981637885?se=Fu8BmEnx8RGd66TepZIIPg&utm_medium=api&utm_source=09275c04&v=067C521BDF1890CF43421C16E48D6DEBEDBBD905"
-   },
-   "location": "London, UK",
-   "policy_focus": false,
-   "posted": "2026-11-28",
-   "practice_area": "Property / Real Estate",
-   "salary": "£46,796 (est.)",
-   "salary_estimated": true,
-   "salary_max": 46796.24,
-   "salary_min": 46796.24,
-   "score": 3,
-   "score_reason": "Base 3; no strong signals either way",
-   "source": "Adzuna",
-   "sources": [
-    "Adzuna"
-   ],
-   "title": "Paralegal (Real Estate Finance)",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/5981637885?se=Fu8BmEnx8RGd66TepZIIPg&utm_medium=api&utm_source=09275c04&v=067C521BDF1890CF43421C16E48D6DEBEDBBD905"
-  },
-  {
-   "category": "",
-   "company": "Keoghs LLP",
-   "contract_raw": "Permanent",
-   "contract_type": "Permanent",
-   "description": "Associate Assistant Lawyer – Complex Injury Claims Location: London or Southampton (also open to other Keoghs office locations) Hours: Full time, 35 hours per week (Monday–Friday, 9am–5pm) Keoghs is looking to appoint an Assistant Lawyer to join our Complex Injury Claims Team in London. This role offers an exceptional opportunity to develop your technical and strategic legal skills while working on high-value, multi-track and catastrophic injury claims alongside an experienced Partner. If you’re passionate about complex litigation, thrive on detailed analysis and want exposure to market-leading work with major insurer clients, this role will give you the challenge, support and progression you’re looking for. The role As an Assistant Lawyer, you’ll play a key role in progressing complex and high-value injury claims from instruction through to resolution. Working closely with a Lead Lawyer, you’ll gain hands-on experience with cases involving brain injury, spinal cord injury, amputations and fatal claims , across EL, PL and RTA matters. Your work will be supervised, with clear feedback and coaching, giving you real scope to develop your expertise in indemnity, liability, quantum and causation within a collaborative and high-performing team. You’ll also work directly with sophisticated insurer clients and senior claims handlers, building trusted relationships and contributing to Keoghs’ wider profile in the market. What you’ll be doing Supporting the Partner on a caseload of RTA, EL, PL, complex, high-value and catastrophic injury claims Managing claims from receipt of instruction to settlement or trial Analysing complex liability and quantum evidence, including large volumes of medical records Preparing chronologies, identifying anomalies and highlighting key issues Assisting with valuation of claims, including use of the Ogden Tables Drafting high-quality technical advice on indemnity, liability, quantum, causation and strategy Interviewing witnesses and drafting statements Drafting pleadings and applications Instructing counsel and attending conferences, JSMs, mediations and trials Liaising confidently with insurer clients, insured parties, experts and other stakeholders Delegating tasks to and supporting the development of Legal Assistants and Paralegals Maintaining accurate case management and MI in line with client requirements What we're looking for You’ll be a 3+ year PQE qualified solicitor or CILEX lawyer with a genuine interest in complex injury and litigation. Claimant and defendant experience will be considered. Essential experience and skills: Experience assisting on claims involving indemnity, liability and quantum Strong analytical and critical thinking skills, particularly around quantum Excellent attention to detail and ability to handle complex evidence Confident written and verbal communication skills, including telephone advocacy Sound understanding of litigation process, case law and court rules Ability to manage competing prio",
-   "experience_evidence": "3+ year",
-   "experience_level": "Experience required",
-   "expires": "2027-01-09",
-   "fingerprint": "associate complex injury assistant lawyer|keoghs",
-   "first_seen": "2026-11-28T08:00:24Z",
-   "hours": "Full-time",
-   "hours_raw": "Full-time",
-   "id": "reed:57621247",
-   "ids": [
-    "reed:57621247"
-   ],
-   "last_seen": "2026-12-28T22:40:14Z",
-   "links": {
-    "Reed": "https://www.reed.co.uk/jobs/associate-complex-injury-assistant-lawyer/57621247"
-   },
-   "location": "London",
-   "policy_focus": false,
-   "posted": "2026-11-28",
-   "practice_area": "Insurance",
-   "salary": "Not specified",
-   "salary_estimated": false,
-   "salary_max": null,
-   "salary_min": null,
-   "score": 2,
-   "score_reason": "Base 3; −1 asks for 3+ year experience",
-   "source": "Reed",
-   "sources": [
-    "Reed"
-   ],
-   "title": "Associate - Complex Injury Assistant Lawyer",
-   "url": "https://www.reed.co.uk/jobs/associate-complex-injury-assistant-lawyer/57621247"
   }
  ],
  "meta": {
-  "last_run": "2026-12-28T22:40:14Z",
+  "last_run": "2026-12-29T07:22:11Z",
   "new_this_run": 53,
-  "previous_run": "2026-12-28T11:50:05Z",
+  "previous_run": "2026-12-28T22:40:14Z",
   "search": {
    "keywords": "paralegal",
    "location": "London",
@@ -11161,9 +10932,9 @@
    "radius_miles": 10
   },
   "sources": {
-   "Adzuna": "ok (141 results)",
+   "Adzuna": "ok (142 results)",
    "Reed": "ok (192 results)"
   },
-  "total": 291
+  "total": 285
  }
 }
